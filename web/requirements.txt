@@ -1,0 +1,10 @@
+﻿fastapi
+uvicorn[standard]
+sqlalchemy
+pwdlib[argon2]
+PyJWT
+python-dotenv
+openai
+tavily-python
+email-validator
+psycopg[binary]>=3.2,<4

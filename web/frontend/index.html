@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+
+<meta property="og:title" content="Connect-IA">
+<meta property="og:description" content="Inteligência artificial conectada ao esporte e à comunidade.">
+<meta property="og:image" content="https://connect-sports.netlify.app/logo.png">
+<meta property="og:type" content="website">
+
+<meta name="theme-color" content="#080b09">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b09">
+    <title>Connect-IA | Connect Spots</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar" id="sidebar">
+            <div class="brand">
+                <div class="brand-icon">C</div>
+                <div>
+                    <h2>CONNECT<span>-IA</span></h2>
+                    <small>CONNECT SPOTS</small>
+                </div>
+            </div>
+
+            <button class="new-chat" id="newChat">+ Nova conversa</button>
+
+            <div class="history-title">SUAS CONVERSAS</div>
+            <div class="history-list" id="historyList">
+                <p class="empty-history">Suas conversas aparecerão aqui.</p>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="user-info">
+                    <div class="avatar" id="userAvatar">U</div>
+                    <div>
+                        <strong id="userName">Usuário</strong>
+                        <small>Connect Spots</small>
+                    </div>
+                </div>
+                <button class="logout" id="logoutButton">Sair da conta</button>
+            </div>
+        </aside>
+
+        <main class="main">
+            <header class="topbar">
+                <button class="menu-button" id="menuButton" aria-label="Abrir menu">☰</button>
+                <span>Connect-IA <span class="online-dot"></span></span>
+                <span class="topbar-label">INTELIGÊNCIA ESPORTIVA</span>
+            </header>
+
+            <section class="chat-area" id="chatArea">
+                <div class="welcome" id="welcome">
+                    <div class="welcome-icon">C</div>
+                    <p class="eyebrow">SUA INTELIGÊNCIA ESPORTIVA</p>
+                    <h1>Olá! Como posso <span>ajudar?</span></h1>
+                    <p class="welcome-text">
+                        Converse sobre esportes, treinamentos, competições
+                        e muito mais. O Connect-IA está pronto para ajudar.
+                    </p>
+
+                    <div class="suggestions">
+                        <button class="suggestion" data-question="Quais são as novidades do esporte?">
+                            <strong>Notícias esportivas</strong>
+                            <small>Fique por dentro das novidades</small>
+                        </button>
+                        <button class="suggestion" data-question="Como posso melhorar meu treinamento de handebol?">
+                            <strong>Treinamentos</strong>
+                            <small>Aprenda e evolua no esporte</small>
+                        </button>
+                        <button class="suggestion" data-question="Quais são os fundamentos do futsal?">
+                            <strong>Aprender esportes</strong>
+                            <small>Conheça técnicas e fundamentos</small>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="messages" id="messages"></div>
+            </section>
+
+            <footer class="composer-area">
+                <form class="composer" id="chatForm">
+                    <textarea
+                        id="messageInput"
+                        placeholder="Pergunte alguma coisa ao Connect-IA..."
+                        rows="1"
+                        maxlength="4000"
+                        required
+                    ></textarea>
+                    <button type="submit" id="sendButton" aria-label="Enviar mensagem">➤</button>
+                </form>
+                <p class="disclaimer">
+                    O Connect-IA pode cometer erros. Confira informações importantes.
+                </p>
+            </footer>
+        </main>
+    </div>
+
+    <div class="auth-overlay" id="authOverlay">
+        <div class="auth-card">
+            <div class="brand auth-brand">
+                <div class="brand-icon">C</div>
+                <div>
+                    <h2>CONNECT<span>-IA</span></h2>
+                    <small>CONNECT SPOTS</small>
+                </div>
+            </div>
+
+            <h1 id="authTitle">Bem-vindo!</h1>
+            <p id="authDescription">Entre na sua conta para continuar.</p>
+
+            <form id="authForm">
+                <label for="authEmail">E-mail</label>
+                <input type="email" id="authEmail" placeholder="seu@email.com" required>
+
+                <label for="authPassword">Senha</label>
+                <input type="password" id="authPassword" placeholder="Sua senha" required>
+
+                <button type="submit" id="authSubmit">Entrar</button>
+            </form>
+
+            <p class="auth-switch">
+                <span id="authSwitchText">Ainda não tem conta?</span>
+                <button id="authSwitch">Criar conta</button>
+            </p>
+            <p class="auth-error" id="authError"></p>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
